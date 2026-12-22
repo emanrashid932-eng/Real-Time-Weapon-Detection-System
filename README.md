@@ -124,3 +124,6 @@ This project was developed as part of my Software Engineering learning journey t
 ---
 
 *This project is developed for educational and demonstration purposes.*
+## Project Demonstration
+
+![Real-Time Weapon Detection System](<Real-Time Weapon Detection Demo.png>)
